@@ -17,8 +17,8 @@ SUMMARY:IT Security Summit Munich
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261205
 UID:f9508d7a7d37-event@cfp-radar
-DESCRIPTION:Website: https://it-security-summit.com/munich\nTopics: devops
- \, security
+DESCRIPTION:Website: https://it-security-summit.com/munich\nTopics: securi
+ ty\, devops
 LOCATION:Munich\, Germany
 TRANSP:OPAQUE
 URL:https://it-security-summit.com/munich
@@ -64,16 +64,6 @@ DESCRIPTION:Website: https://www.it-tage.org\nCFP: https://www.ittage.info
 LOCATION:Frankfurt am Main\, Germany
 TRANSP:OPAQUE
 URL:https://www.it-tage.org
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FOSS for All Conference
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-UID:df3094edb41a-event@cfp-radar
-DESCRIPTION:Website: https://2026.fossforall.org
-LOCATION:Seoul\, South Korea
-TRANSP:OPAQUE
-URL:https://2026.fossforall.org
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[CFP Deadline] Build It Summit
