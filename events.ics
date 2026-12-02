@@ -25,28 +25,6 @@ TRANSP:OPAQUE
 URL:https://www.it-tage.org
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CFP Deadline] Build It Summit
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-UID:b1ed3d055793-cfp@cfp-radar
-DESCRIPTION:Website: https://builditsummit.com\nCFP: https://builditsummit
- .com/call-for-speakers\nTopics: devops
-LOCATION:Paris\, France
-TRANSP:TRANSPARENT
-URL:https://builditsummit.com/call-for-speakers
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Build It Summit
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261204
-UID:b1ed3d055793-event@cfp-radar
-DESCRIPTION:Website: https://builditsummit.com\nCFP: https://builditsummit
- .com/call-for-speakers\nTopics: devops
-LOCATION:Paris\, France
-TRANSP:OPAQUE
-URL:https://builditsummit.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Oh My Hack
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
