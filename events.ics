@@ -57,26 +57,6 @@ TRANSP:OPAQUE
 URL:https://compute.daytona.io
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:JavaLand
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270304
-UID:c2dba2d1ceb5-event@cfp-radar
-DESCRIPTION:Website: https://www.javaland.eu\nTopics: devops
-LOCATION:Rust\, Germany
-TRANSP:OPAQUE
-URL:https://www.javaland.eu
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BASTA! Spring
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270306
-UID:d1ca8bc41599-event@cfp-radar
-DESCRIPTION:Website: https://basta.net/frankfurt\nTopics: devops
-LOCATION:Frankfurt am Main\, Germany
-TRANSP:OPAQUE
-URL:https://basta.net/frankfurt
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[CFP Deadline] Mountain Camp
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
@@ -99,28 +79,6 @@ TRANSP:OPAQUE
 URL:https://drupalmountaincamp.ch
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CFP Deadline] Test Automation Days
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-UID:078aa2a6764d-cfp@cfp-radar
-DESCRIPTION:Website: https://www.testautomationdays.com\nCFP: https://www.
- testautomationdays.com/call-for-cases
-LOCATION:Hilversum\, Netherlands
-TRANSP:TRANSPARENT
-URL:https://www.testautomationdays.com/call-for-cases
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Test Automation Days
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270305
-UID:078aa2a6764d-event@cfp-radar
-DESCRIPTION:Website: https://www.testautomationdays.com\nCFP: https://www.
- testautomationdays.com/call-for-cases
-LOCATION:Hilversum\, Netherlands
-TRANSP:OPAQUE
-URL:https://www.testautomationdays.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Enterprise Private AI UAE
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
@@ -129,28 +87,6 @@ DESCRIPTION:Website: https://airswipe-global.com
 LOCATION:Dubai\, UAE
 TRANSP:OPAQUE
 URL:https://airswipe-global.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[CFP Deadline] ParisTestConf
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-UID:1b0d388b8cd9-cfp@cfp-radar
-DESCRIPTION:Website: https://paristestconf.com\nCFP: https://sessionize.co
- m/paristestconf-2027
-LOCATION:Paris\, France
-TRANSP:TRANSPARENT
-URL:https://sessionize.com/paristestconf-2027
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ParisTestConf
-DTSTART;VALUE=DATE:20270323
-DTEND;VALUE=DATE:20270324
-UID:1b0d388b8cd9-event@cfp-radar
-DESCRIPTION:Website: https://paristestconf.com\nCFP: https://sessionize.co
- m/paristestconf-2027
-LOCATION:Paris\, France
-TRANSP:OPAQUE
-URL:https://paristestconf.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[CFP Deadline] SunSecCon
@@ -197,28 +133,6 @@ TRANSP:OPAQUE
 URL:https://www.socallinuxexpo.org/scale/24x
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CFP Deadline] DevOpsDay LA
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-UID:99c6a05cc82c-cfp@cfp-radar
-DESCRIPTION:Website: https://devopsdays.org/events/2027-los-angeles\nCFP: 
- http://devopsdays.org/events/2027-los-angeles/propose\nTopics: devops
-LOCATION:Pasadena\, CA\, USA
-TRANSP:TRANSPARENT
-URL:http://devopsdays.org/events/2027-los-angeles/propose
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DevOpsDay LA
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-UID:99c6a05cc82c-event@cfp-radar
-DESCRIPTION:Website: https://devopsdays.org/events/2027-los-angeles\nCFP: 
- http://devopsdays.org/events/2027-los-angeles/propose\nTopics: devops
-LOCATION:Pasadena\, CA\, USA
-TRANSP:OPAQUE
-URL:https://devopsdays.org/events/2027-los-angeles
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[CFP Deadline] BSides Prague
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -263,60 +177,6 @@ TRANSP:OPAQUE
 URL:https://ocxconf.org
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CFP Deadline] STAREAST
-DTSTART;VALUE=DATE:20260906
-DTEND;VALUE=DATE:20260907
-UID:836c998b7ddd-cfp@cfp-radar
-DESCRIPTION:Website: https://stareast.techwell.com\nCFP: https://stareast.
- techwell.com/speak-stareast
-LOCATION:Orlando\, FL\, USA
-TRANSP:TRANSPARENT
-URL:https://stareast.techwell.com/speak-stareast
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:STAREAST
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270501
-UID:836c998b7ddd-event@cfp-radar
-DESCRIPTION:Website: https://stareast.techwell.com\nCFP: https://stareast.
- techwell.com/speak-stareast
-LOCATION:Orlando\, FL\, USA
-TRANSP:OPAQUE
-URL:https://stareast.techwell.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[CFP Deadline] EuroSTAR Conference
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-UID:ffc7a43d7c96-cfp@cfp-radar
-DESCRIPTION:Website: https://conference.eurostarsoftwaretesting.com\nCFP: 
- https://conference.eurostarsoftwaretesting.com/call-for-submissions
-LOCATION:Copenhagen\, Denmark
-TRANSP:TRANSPARENT
-URL:https://conference.eurostarsoftwaretesting.com/call-for-submissions
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EuroSTAR Conference
-DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270515
-UID:ffc7a43d7c96-event@cfp-radar
-DESCRIPTION:Website: https://conference.eurostarsoftwaretesting.com\nCFP: 
- https://conference.eurostarsoftwaretesting.com/call-for-submissions
-LOCATION:Copenhagen\, Denmark
-TRANSP:OPAQUE
-URL:https://conference.eurostarsoftwaretesting.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DevOpsCon San Diego
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270529
-UID:8b353539ed8f-event@cfp-radar
-DESCRIPTION:Website: https://devopscon.io/san-diego\nTopics: devops
-LOCATION:San Diego\, CA\, USA
-TRANSP:OPAQUE
-URL:https://devopscon.io/san-diego
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:International Conference on Cybersecurity\, AI & Future Digital In
  frastructure
 DTSTART;VALUE=DATE:20270609
@@ -326,26 +186,6 @@ DESCRIPTION:Website: https://cyberfuture2027.com\nTopics: security
 LOCATION:Singapore\, Singapore
 TRANSP:OPAQUE
 URL:https://cyberfuture2027.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GopherCon Europe + HeyAI
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270618
-UID:723c0388f6a8-event@cfp-radar
-DESCRIPTION:Website: https://www.gophercon.eu\nTopics: devops
-LOCATION:Berlin\, Germany
-TRANSP:OPAQUE
-URL:https://www.gophercon.eu
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DevOpsCon Berlin
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270619
-UID:e382c306d5b5-event@cfp-radar
-DESCRIPTION:Website: https://devopscon.io/berlin\nTopics: devops
-LOCATION:Berlin\, Germany
-TRANSP:OPAQUE
-URL:https://devopscon.io/berlin
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IT Security Summit Berlin
@@ -379,16 +219,6 @@ DESCRIPTION:Website: https://www.acceleratetomorrow.com\nCFP: https://www.
 LOCATION:Berlin\, Germany
 TRANSP:OPAQUE
 URL:https://www.acceleratetomorrow.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BASTA! Fall
-DTSTART;VALUE=DATE:20270927
-DTEND;VALUE=DATE:20271002
-UID:588f2c55d3e4-event@cfp-radar
-DESCRIPTION:Website: https://basta.net/mainz\nTopics: devops
-LOCATION:Mainz\, Germany
-TRANSP:OPAQUE
-URL:https://basta.net/mainz
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IT Security Summit Munich
