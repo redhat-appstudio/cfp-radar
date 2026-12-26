@@ -985,7 +985,7 @@
     "cfp_url": "https://www.ittage.informatik-aktuell.de/index.html",
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-25T06:15:35.092744",
+    "last_updated": "2026-12-26T06:13:53.885327",
     "id": "f58d484e1a4d"
   },
   {
@@ -1003,8 +1003,24 @@
     "cfp_url": "https://builditsummit.com/call-for-speakers",
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-25T06:15:35.092738",
+    "last_updated": "2026-12-26T06:13:53.885322",
     "id": "b1ed3d055793"
+  },
+  {
+    "name": "Oh My Hack",
+    "city": "Warsaw",
+    "country": "Poland",
+    "start_date": "2026-12-02",
+    "website": "https://omhconf.pl",
+    "event_type": "conference",
+    "end_date": "2026-12-02",
+    "topics": [],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.3,
+    "last_updated": "2026-12-26T06:13:54.074962",
+    "id": "74f39140e7c7"
   },
   {
     "name": "SciPy India",
@@ -1019,7 +1035,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-25T06:15:35.614028",
+    "last_updated": "2026-12-26T06:13:54.160076",
     "id": "9271fd3568bc"
   },
   {
@@ -1035,7 +1051,7 @@
     "cfp_url": "https://upstream.snowxa.com/submissions",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-25T06:15:35.533618",
+    "last_updated": "2026-12-26T06:13:54.052249",
     "id": "0f9f94494966"
   },
   {
@@ -1051,7 +1067,7 @@
     "cfp_url": "https://cfp.fun-ocaml.com/fun-ocaml-2027-bengaluru/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-25T06:15:35.533654",
+    "last_updated": "2026-12-26T06:13:54.052281",
     "id": "21e4cbe55832"
   },
   {
@@ -1067,8 +1083,44 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.3,
-    "last_updated": "2026-12-25T06:15:35.393561",
+    "last_updated": "2026-12-26T06:13:53.953958",
     "id": "ff3d77a97583"
+  },
+  {
+    "name": "JavaLand",
+    "city": "Rust",
+    "country": "Germany",
+    "start_date": "2027-03-01",
+    "website": "https://www.javaland.eu",
+    "event_type": "conference",
+    "end_date": "2027-03-03",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.44999999999999996,
+    "last_updated": "2026-12-26T06:13:53.807759",
+    "id": "c2dba2d1ceb5"
+  },
+  {
+    "name": "BASTA! Spring",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "start_date": "2027-03-01",
+    "website": "https://basta.net/frankfurt",
+    "event_type": "conference",
+    "end_date": "2027-03-05",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.5499999999999999,
+    "last_updated": "2026-12-26T06:13:53.807809",
+    "id": "d1ca8bc41599"
   },
   {
     "name": "Mountain Camp",
@@ -1083,8 +1135,24 @@
     "cfp_url": "https://event.drupalmountaincamp.ch/mountain-camp-2027",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-25T06:15:35.533662",
+    "last_updated": "2026-12-26T06:13:54.052289",
     "id": "9d01e2ce8447"
+  },
+  {
+    "name": "Test Automation Days",
+    "city": "Hilversum",
+    "country": "Netherlands",
+    "start_date": "2027-03-03",
+    "website": "https://www.testautomationdays.com",
+    "event_type": "conference",
+    "end_date": "2027-03-04",
+    "topics": [],
+    "cfp_deadline": "2026-10-20",
+    "cfp_url": "https://www.testautomationdays.com/call-for-cases",
+    "description": "",
+    "relevance_score": 0.4,
+    "last_updated": "2026-12-26T06:13:54.299323",
+    "id": "078aa2a6764d"
   },
   {
     "name": "Enterprise Private AI UAE",
@@ -1099,8 +1167,24 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.3,
-    "last_updated": "2026-12-25T06:15:35.917416",
+    "last_updated": "2026-12-26T06:13:54.218070",
     "id": "16b7947860f1"
+  },
+  {
+    "name": "ParisTestConf",
+    "city": "Paris",
+    "country": "France",
+    "start_date": "2027-03-23",
+    "website": "https://paristestconf.com",
+    "event_type": "conference",
+    "end_date": "2027-03-23",
+    "topics": [],
+    "cfp_deadline": "2026-10-31",
+    "cfp_url": "https://sessionize.com/paristestconf-2027",
+    "description": "",
+    "relevance_score": 0.4,
+    "last_updated": "2026-12-26T06:13:54.299355",
+    "id": "1b0d388b8cd9"
   },
   {
     "name": "SunSecCon",
@@ -1115,7 +1199,7 @@
     "cfp_url": "https://www.sunseccon.org/2027/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-25T06:15:35.393600",
+    "last_updated": "2026-12-26T06:13:53.953993",
     "id": "45e07d2e16f7"
   },
   {
@@ -1131,8 +1215,26 @@
     "cfp_url": "https://www.socallinuxexpo.org/scale/24x/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-25T06:15:35.533669",
+    "last_updated": "2026-12-26T06:13:54.052295",
     "id": "06f684f171df"
+  },
+  {
+    "name": "DevOpsDay LA",
+    "city": "Pasadena, CA",
+    "country": "USA",
+    "start_date": "2027-04-02",
+    "website": "https://devopsdays.org/events/2027-los-angeles",
+    "event_type": "conference",
+    "end_date": "2027-04-02",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": "2026-12-01",
+    "cfp_url": "http://devopsdays.org/events/2027-los-angeles/propose",
+    "description": "",
+    "relevance_score": 0.7999999999999999,
+    "last_updated": "2026-12-26T06:13:53.807823",
+    "id": "99c6a05cc82c"
   },
   {
     "name": "BSides Prague",
@@ -1147,7 +1249,7 @@
     "cfp_url": "https://cfp.bsidesprg.cz/2027/cfp",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-25T06:15:35.393609",
+    "last_updated": "2026-12-26T06:13:53.954001",
     "id": "71865c40ff1a"
   },
   {
@@ -1163,8 +1265,58 @@
     "cfp_url": "https://ocxconf.org/call-for-proposals",
     "description": "",
     "relevance_score": 0.5,
-    "last_updated": "2026-12-25T06:15:35.533677",
+    "last_updated": "2026-12-26T06:13:54.052301",
     "id": "4d1790c7a809"
+  },
+  {
+    "name": "STAREAST",
+    "city": "Orlando, FL",
+    "country": "USA",
+    "start_date": "2027-04-25",
+    "website": "https://stareast.techwell.com",
+    "event_type": "conference",
+    "end_date": "2027-04-30",
+    "topics": [],
+    "cfp_deadline": "2026-09-06",
+    "cfp_url": "https://stareast.techwell.com/speak-stareast",
+    "description": "",
+    "relevance_score": 0.4,
+    "last_updated": "2026-12-26T06:13:54.299363",
+    "id": "836c998b7ddd"
+  },
+  {
+    "name": "EuroSTAR Conference",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "start_date": "2027-05-11",
+    "website": "https://conference.eurostarsoftwaretesting.com",
+    "event_type": "conference",
+    "end_date": "2027-05-14",
+    "topics": [],
+    "cfp_deadline": "2026-09-30",
+    "cfp_url": "https://conference.eurostarsoftwaretesting.com/call-for-submissions",
+    "description": "",
+    "relevance_score": 0.5,
+    "last_updated": "2026-12-26T06:13:54.299369",
+    "id": "ffc7a43d7c96"
+  },
+  {
+    "name": "DevOpsCon San Diego",
+    "city": "San Diego, CA",
+    "country": "USA",
+    "start_date": "2027-05-24",
+    "website": "https://devopscon.io/san-diego",
+    "event_type": "conference",
+    "end_date": "2027-05-28",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.7,
+    "last_updated": "2026-12-26T06:13:53.807832",
+    "id": "8b353539ed8f"
   },
   {
     "name": "International Conference on Cybersecurity, AI & Future Digital Infrastructure",
@@ -1181,8 +1333,44 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.44999999999999996,
-    "last_updated": "2026-12-25T06:15:35.393619",
+    "last_updated": "2026-12-26T06:13:53.954009",
     "id": "5b75f4dbb0f8"
+  },
+  {
+    "name": "GopherCon Europe + HeyAI",
+    "city": "Berlin",
+    "country": "Germany",
+    "start_date": "2027-06-14",
+    "website": "https://www.gophercon.eu",
+    "event_type": "conference",
+    "end_date": "2027-06-17",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.5499999999999999,
+    "last_updated": "2026-12-26T06:13:53.807842",
+    "id": "723c0388f6a8"
+  },
+  {
+    "name": "DevOpsCon Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "start_date": "2027-06-14",
+    "website": "https://devopscon.io/berlin",
+    "event_type": "conference",
+    "end_date": "2027-06-18",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.7,
+    "last_updated": "2026-12-26T06:13:53.807849",
+    "id": "e382c306d5b5"
   },
   {
     "name": "IT Security Summit Berlin",
@@ -1199,7 +1387,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-25T06:15:35.393628",
+    "last_updated": "2026-12-26T06:13:53.954017",
     "id": "74535e8436aa"
   },
   {
@@ -1215,8 +1403,26 @@
     "cfp_url": "https://www.acceleratetomorrow.com/become-a-speaker#speakersform",
     "description": "",
     "relevance_score": 0.4,
-    "last_updated": "2026-12-25T06:15:35.708552",
+    "last_updated": "2026-12-26T06:13:54.130638",
     "id": "67de3522a070"
+  },
+  {
+    "name": "BASTA! Fall",
+    "city": "Mainz",
+    "country": "Germany",
+    "start_date": "2027-09-27",
+    "website": "https://basta.net/mainz",
+    "event_type": "conference",
+    "end_date": "2027-10-01",
+    "topics": [
+      "devops"
+    ],
+    "cfp_deadline": null,
+    "cfp_url": null,
+    "description": "",
+    "relevance_score": 0.5499999999999999,
+    "last_updated": "2026-12-26T06:13:53.807854",
+    "id": "588f2c55d3e4"
   },
   {
     "name": "IT Security Summit Munich",
@@ -1233,7 +1439,7 @@
     "cfp_url": null,
     "description": "",
     "relevance_score": 0.5499999999999999,
-    "last_updated": "2026-12-25T06:15:35.393635",
+    "last_updated": "2026-12-26T06:13:53.954023",
     "id": "04bd66a02b65"
   }
 ]
